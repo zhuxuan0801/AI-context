@@ -2,6 +2,11 @@
 
 > 供 AI 助手读取的个人上下文集合。目的是让任意模型快速了解我的背景、协作偏好与既有决策，减少重复沟通。
 
+## 访问入口
+
+- 主入口：https://raw.githubusercontent.com/zhuxuan0801/AI-context/main/llms.txt
+- 镜像（raw 不通时用）：https://cdn.jsdelivr.net/gh/zhuxuan0801/AI-context@main/llms.txt
+
 ## 读取顺序
 
 1. profile/preferences.md —— 沟通风格、协作方式、技术栈、创作方向
@@ -11,6 +16,8 @@
 
 - [profile/preferences.md](https://raw.githubusercontent.com/zhuxuan0801/AI-context/main/profile/preferences.md)：个人画像与协作偏好
 - [memory/decisions.md](https://raw.githubusercontent.com/zhuxuan0801/AI-context/main/memory/decisions.md)：长期记忆与决策记录
+
+镜像同路径替换前缀即可：`https://cdn.jsdelivr.net/gh/zhuxuan0801/AI-context@main/<路径>`
 
 ## 使用约定
 

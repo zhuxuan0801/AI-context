@@ -10,6 +10,14 @@
 
 之后这个会话里的 AI 就知道我是谁、怎么跟我协作、哪些方向已经否决过。
 
+## 访问入口
+
+| 入口 | 地址 | 说明 |
+| --- | --- | --- |
+| 主入口（海外 AI） | `https://raw.githubusercontent.com/zhuxuan0801/AI-context/main/llms.txt` | 标准 raw 地址 |
+| 镜像（国内可用） | `https://cdn.jsdelivr.net/gh/zhuxuan0801/AI-context@main/llms.txt` | raw 被墙时用这个 |
+| 仓库首页 | `https://github.com/zhuxuan0801/AI-context` | 人看 |
+
 ## 文件结构
 
 | 路径 | 内容 |
