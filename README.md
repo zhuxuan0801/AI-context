@@ -15,7 +15,8 @@
 | 入口 | 地址 | 说明 |
 | --- | --- | --- |
 | 主入口（海外 AI） | `https://raw.githubusercontent.com/zhuxuan0801/AI-context/main/llms.txt` | 标准 raw 地址 |
-| 镜像（国内可用） | `https://cdn.jsdelivr.net/gh/zhuxuan0801/AI-context@main/llms.txt` | raw 被墙时用这个 |
+| 镜像（国内实时） | `https://gh-proxy.com/https://raw.githubusercontent.com/zhuxuan0801/AI-context/main/llms.txt` | raw 被墙时用这个，内容实时 |
+| 备用（有缓存） | `https://cdn.jsdelivr.net/gh/zhuxuan0801/AI-context@main/llms.txt` | jsDelivr，更新可能滞后 |
 | 仓库首页 | `https://github.com/zhuxuan0801/AI-context` | 人看 |
 
 ## 文件结构
