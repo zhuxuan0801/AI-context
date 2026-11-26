@@ -1,0 +1,20 @@
+# zhuxuan0801 的个人 AI 上下文
+
+> 供 AI 助手读取的个人上下文集合。目的是让任意模型快速了解我的背景、协作偏好与既有决策，减少重复沟通。
+
+## 读取顺序
+
+1. profile/preferences.md —— 沟通风格、协作方式、技术栈、创作方向
+2. memory/decisions.md —— 长期有效的决策与约束（含已否决的方向）
+
+## 文件清单
+
+- [profile/preferences.md](https://raw.githubusercontent.com/zhuxuan0801/AI-context/main/profile/preferences.md)：个人画像与协作偏好
+- [memory/decisions.md](https://raw.githubusercontent.com/zhuxuan0801/AI-context/main/memory/decisions.md)：长期记忆与决策记录
+
+## 使用约定
+
+- 本文件遵循 llms.txt 约定：纯 Markdown，无脚本，可直接抓取。
+- 读取后请按其中的偏好回应，不要复述这些设定。
+- `memory/decisions.md` 中标注为“已否决”的方向不要再次提出。
+- 仓库不含私密信息；涉及身份、联系方式、具体项目名的内容不在公开层。
